@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Artur Queiroz · Portfólio</title>
+<meta name="claude:search" content="Portfólio de um designer de UX/UI com estudos de caso de aplicativos, sites, pesquisa de experiência, design de serviço, identidade visual e jogos. A página tem fundo escuro arroxeado, anéis animados, foto do autor, filtro de projetos por categoria e seções com imagens e vídeo de cada case. É um site pessoal de portfólio, como um currículo visual.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#191828;--sf:#221f38;--sf2:#2b2746;--ink:#f3f1fa;--mute:#bdb7dc;--line:#3a3560;--ac:#a89cf0;--brand:#5f5598;--d:"Space Grotesk",system-ui,sans-serif;--ease:cubic-bezier(.2,.7,.2,1)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,"Helvetica Neue",Helvetica,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:var(--d);line-height:1.05;margin:0;font-weight:700}
+a{color:var(--ac)}img,video{max-width:100%;display:block}
+.w{max-width:1240px;margin:0 auto;padding-inline:max(5vw,16px)}
+.band{padding-block:clamp(48px,7vw,104px)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--ac);outline-offset:3px;border-radius:6px}
+html.js .rv{opacity:0;transform:translateY(28px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+html.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}html.js .rv{opacity:1;transform:none}}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:20;background:rgb(25 24 40/.86);backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:border-color .3s,background .3s}
+.top.sc{border-color:var(--line);background:rgb(25 24 40/.95)}
+.top .w{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
+.mark{display:flex;align-items:center;gap:10px;font-family:var(--d);font-weight:700;font-size:19px;color:var(--ink);text-decoration:none}
+.mark img{height:34px;width:auto;transition:transform .5s var(--ease)}
+.mark:hover img{transform:rotate(-12deg) scale(1.06)}
+.top nav{display:flex;gap:2px;flex-wrap:wrap}
+.top nav a{position:relative;color:var(--mute);text-decoration:none;padding:10px 12px;border-radius:8px;font-size:15px;transition:color .2s}
+.top nav a::after{content:"";position:absolute;left:12px;right:12px;bottom:6px;height:2px;background:var(--ac);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease)}
+.top nav a:hover,.top nav a.on{color:var(--ink)}
+.top nav a:hover::after,.top nav a.on::after{transform:scaleX(1)}
+@media(max-width:560px){.top nav a.opt{display:none}.mark span{display:none}}
+</style>
+<header class="top" id="top"><div class="w">
+  <a class="mark" href="#inicio"><img src="img/aq-logo.png" alt="" width="205" height="240"><span>Artur Queiroz</span></a>
+  <nav aria-label="Seções">
+    <a href="#trabalhos" data-s="trabalhos">Trabalhos</a>
+    <a class="opt" href="#sobre" data-s="sobre">Sobre</a>
+    <a href="#contato" data-s="contato">Contato</a>
+  </nav>
+</div></header>
+
+<style>
+.hero{position:relative;background:var(--brand);overflow:hidden;isolation:isolate}
+.rings{position:absolute;z-index:-1;border-radius:50%;pointer-events:none}
+.rings i{position:absolute;inset:0;border-radius:50%;border:clamp(22px,3vw,40px) solid #7466b4;opacity:.55}
+.rings i:nth-child(2){inset:18%;opacity:.45}.rings i:nth-child(3){inset:36%;opacity:.35}
+.r1{width:min(62vw,720px);aspect-ratio:1;right:-18vw;top:-22vw;animation:pulse 9s ease-in-out infinite}
+.r2{width:min(40vw,460px);aspect-ratio:1;left:-14vw;bottom:-16vw;animation:pulse 11s ease-in-out infinite reverse}
+@keyframes pulse{50%{transform:scale(1.06) rotate(8deg)}}
+.hero .w{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);align-items:end;gap:clamp(24px,4vw,64px);padding-top:clamp(40px,6vw,88px)}
+.hero h1{font-size:clamp(40px,5.6vw,76px);letter-spacing:-.025em}
+.hero h1 span{display:inline-block}
+.role{font-family:var(--d);font-size:clamp(22px,2.6vw,32px);font-weight:500;margin:14px 0 22px;color:#e4dfff}
+.lede{font-size:clamp(16px,1.4vw,18px);max-width:34em;margin:0 0 28px;color:#efecfb}
+.pill{display:inline-flex;align-items:center;gap:8px;background:#191828;color:var(--ink);border-radius:99px;padding:8px 14px;font-size:14px;margin:0 0 22px}
+.pill i{width:9px;height:9px;border-radius:50%;background:#7ee0a6;display:block;box-shadow:0 0 0 0 #7ee0a6;animation:ping 2.2s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 9px rgb(126 224 166/0)}100%{box-shadow:0 0 0 0 rgb(126 224 166/0)}}
+.cta{display:flex;flex-wrap:wrap;gap:12px;padding-bottom:clamp(40px,6vw,88px)}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:12px;font-weight:600;text-decoration:none;font-size:15px;transition:transform .25s var(--ease),background .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.p{background:#f3f1fa;color:#191828}.btn.s{border:1.5px solid #cfc8f5;color:#fff}
+.btn.p:hover{background:#fff}.btn.s:hover{background:rgb(255 255 255/.1)}
+.btn b{transition:transform .25s var(--ease)}.btn:hover b{transform:translateY(3px)}
+.photo{align-self:stretch;display:flex;align-items:flex-end}
+.photo img{width:100%;height:auto;aspect-ratio:4/5;max-height:min(640px,78vh);object-fit:cover;object-position:50% 25%;border-radius:22px 22px 0 0}
+.in1{animation:up .9s var(--ease) both}.d1{animation-delay:.08s}.d2{animation-delay:.18s}.d3{animation-delay:.28s}.d4{animation-delay:.38s}.d5{animation-delay:.48s}
+.photo.in1{animation:rise 1.1s var(--ease) .15s both}
+@keyframes up{from{opacity:0;transform:translateY(26px)}}
+@keyframes rise{from{opacity:0;transform:translateY(60px)}}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line)}
+.facts div{background:var(--bg);padding:22px max(2vw,16px)}
+.facts b{display:block;font-family:var(--d);font-size:clamp(17px,1.8vw,22px);font-weight:600}
+.facts span{color:var(--mute);font-size:14px}
+@media(max-width:780px){.hero .w{grid-template-columns:1fr}.photo{order:-1}.photo img{aspect-ratio:1/1;border-radius:18px;max-width:420px}.cta{padding-bottom:40px}.facts{grid-template-columns:1fr}}
+</style>
+<section class="hero" id="inicio">
+  <div class="rings r1" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="rings r2" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="w">
+    <div>
+      <p class="pill in1 d1"><i></i>Aberto a vagas remotas de UX/UI e jogos</p>
+      <h1 class="in1 d2">Artur Miranda Queiroz</h1>
+      <p class="role in1 d3">Designer de UX/UI que também programa</p>
+      <p class="lede in1 d4">Desenho produtos digitais da pesquisa ao protótipo em alta fidelidade. Venho dos jogos digitais e do desenvolvimento front-end em Flutter, então penso na experiência de quem usa e em como cada tela vai virar código.</p>
+      <div class="cta in1 d5">
+        <a class="btn p" href="#trabalhos">Ver trabalhos <b aria-hidden="true">↓</b></a>
+        <a class="btn s" href="https://www.linkedin.com/in/arturmirandaqueiroz/">LinkedIn</a>
+        <a class="btn s" href="#contato">Contato</a>
+      </div>
+    </div>
+    <div class="photo in1"><img src="img/artur.webp" alt="Retrato de Artur Queiroz ao ar livre, ao pôr do sol" width="900" height="1113"></div>
+  </div>
+</section>
+<div class="facts">
+  <div><b>Design · CESAR School</b><span>Bacharelado em andamento, 2024–2028</span></div>
+  <div><b>Jogos Digitais · Unicap</b><span>Bacharelado concluído, 2020–2023</span></div>
+  <div><b>Front-end Flutter</b><span>Mobiis e Feeder Intelligence, do Figma ao código</span></div>
+</div>
+
+<style>
+.strip{overflow:hidden;border-block:1px solid var(--line);background:var(--sf);padding:16px 0}
+.strip ul{display:flex;gap:28px;width:max-content;margin:0;padding:0;list-style:none;animation:slide 48s linear infinite}
+.strip:hover ul{animation-play-state:paused}
+.strip li{font-family:var(--d);font-size:clamp(17px,1.8vw,21px);font-weight:500;color:var(--mute);white-space:nowrap;display:flex;align-items:center;gap:28px}
+.strip li::after{content:"";width:8px;height:8px;border-radius:50%;background:var(--ac)}
+@keyframes slide{to{transform:translateX(-50%)}}
+</style>
+<div class="strip" aria-label="Ferramentas e práticas"><ul id="strip"></ul></div>
+
+<style>
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px 40px;margin-bottom:28px}
+.head h2{font-size:clamp(32px,4.4vw,52px)}
+.head p{color:var(--mute);max-width:34em;margin:0}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px}
+.filters button{border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:99px;padding:0 18px;min-height:44px;font:inherit;font-size:14.5px;cursor:pointer;transition:background .2s,border-color .2s,color .2s}
+.filters button:hover{border-color:var(--ac)}
+.filters button[aria-pressed=true]{background:var(--ac);border-color:var(--ac);color:#191828;font-weight:600}
+.filters span{opacity:.7;margin-left:6px;font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:18px}
+.card{display:block;background:var(--sf);border-radius:16px;overflow:hidden;text-decoration:none;color:var(--ink);border:1px solid var(--line);transition:transform .35s var(--ease),border-color .3s,box-shadow .35s}
+.card:hover{transform:translateY(-6px);border-color:var(--ac);box-shadow:0 18px 40px -18px rgb(0 0 0/.7)}
+.card .im{overflow:hidden;aspect-ratio:16/10}
+.card img{width:100%;height:100%;object-fit:cover;object-position:50% 0;transition:transform .6s var(--ease)}
+.card:hover img{transform:scale(1.05)}
+.card div.t{padding:16px 18px 20px}
+.card h3{font-size:21px;margin-bottom:6px}
+.card p{margin:0;color:var(--mute);font-size:14.5px;line-height:1.45}
+.cat{display:inline-block;font-size:13px;color:var(--ac);margin-bottom:6px}
+.card.out{display:none}
+.card.pop{animation:pop .45s var(--ease) both}
+@keyframes pop{from{opacity:0;transform:scale(.96)}}
+</style>
+<section class="band" id="trabalhos"><div class="w">
+  <div class="head rv">
+    <h2>Trabalhos selecionados</h2>
+    <p>A maior parte nasceu de desafios propostos na graduação. Filtre por área ou role a página para ver cada case completo.</p>
+  </div>
+  <div class="filters rv" id="filters" role="group" aria-label="Filtrar projetos"></div>
+  <div class="grid" id="cards"></div>
+</div></section>
+
+<style>
+.cs{border-top:1px solid var(--line)}
+.group{padding-top:clamp(40px,6vw,80px)}
+.group>h2{font-size:clamp(30px,3.6vw,44px);color:var(--ac)}
+.group>p{color:var(--mute);max-width:40em;margin:10px 0 0}
+.case{padding-block:clamp(40px,6vw,80px);border-bottom:1px solid var(--line)}
+.case:last-child{border-bottom:0}
+.ch{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,64px);margin-bottom:32px}
+.ch h3{font-size:clamp(32px,4.2vw,50px);letter-spacing:-.02em}
+.ch .sub{font-family:var(--d);font-size:clamp(19px,2vw,24px);font-weight:500;color:#e4dfff;margin:10px 0 18px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:0;list-style:none}
+.tags li{background:var(--sf2);border-radius:8px;padding:5px 10px;font-size:13.5px;color:var(--mute)}
+.me{margin:18px 0 0;padding:14px 16px;border-radius:12px;background:var(--sf);border:1px solid var(--line);font-size:15px}
+.me b{color:var(--ac);display:block;font-size:14px;margin-bottom:2px}
+.ch dl{margin:0;display:grid;gap:16px}
+.ch dt{font-weight:600;font-size:15px;color:var(--ac)}
+.ch dd{margin:2px 0 0;color:#ddd9f0}
+.note{font-size:13.5px;color:var(--mute);margin-top:14px}
+.shots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.shots figure{margin:0;background:var(--sf);border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+.shots figure.full{grid-column:1/-1}
+.shots button{all:unset;cursor:zoom-in;display:block;width:100%;overflow:hidden}
+.shots button:focus-visible{outline:2px solid var(--ac);outline-offset:-2px}
+.shots img{width:100%;height:auto;transition:transform .6s var(--ease)}
+.shots button:hover img{transform:scale(1.02)}
+.shots video{width:100%;height:auto;background:#000}
+.shots figcaption{padding:12px 16px;font-size:14px;color:var(--mute)}
+.links{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:16px}
+.links a{font-weight:600;text-decoration:none;border-bottom:1px solid currentColor;padding:6px 0}
+.links a:hover{color:#fff}
+.links a.fig{border:1.5px solid var(--ac);border-radius:10px;padding:0 16px;min-height:44px;display:inline-flex;align-items:center;transition:background .2s,color .2s}
+.links a.fig:hover{background:var(--ac);color:#191828}
+.tall{max-height:680px;overflow:auto}
+@media(max-width:780px){.ch,.shots{grid-template-columns:1fr}}
+</style>
+<section class="cs" id="cases"><div class="w" id="groups"></div></section>
+
+<style>
+.about{background:var(--sf)}
+.ab{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,72px);align-items:start}
+.ab h2{font-size:clamp(32px,4.4vw,52px);margin-bottom:20px}
+.ab p{color:#ddd9f0;margin:0 0 14px;max-width:38em}
+.tl{list-style:none;padding:0;margin:28px 0 0}
+.tl li{display:grid;grid-template-columns:120px minmax(0,1fr);gap:16px;padding:16px 0;border-top:1px solid var(--line)}
+.tl time{color:var(--ac);font-size:14px;font-weight:600}
+.tl b{display:block}.tl span{color:var(--mute);font-size:14.5px}
+.sk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.sk div{background:var(--bg);border-radius:14px;padding:18px 20px;border:1px solid var(--line);transition:border-color .3s,transform .35s var(--ease)}
+.sk div:hover{border-color:var(--ac);transform:translateY(-3px)}
+.sk h3{font-size:19px;margin-bottom:10px}
+.sk ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}
+.sk li{background:var(--sf2);border-radius:8px;padding:4px 10px;font-size:14px}
+@media(max-width:860px){.ab{grid-template-columns:1fr}}
+@media(max-width:520px){.sk{grid-template-columns:1fr}.tl li{grid-template-columns:1fr;gap:2px}}
+</style>
+<section class="band about" id="sobre"><div class="w ab">
+  <div class="rv">
+    <h2>Sobre mim</h2>
+    <p>Comecei pelos jogos. Na graduação em Jogos Digitais aprendi a pensar em regras, ritmo e no que sente quem está do outro lado da tela.</p>
+    <p>Depois trabalhei como desenvolvedor front-end em Flutter, desenhando interfaces no Figma e implementando cada tela em código para mobile e desktop. Hoje curso Design na CESAR School e me dedico a UX/UI: pesquisa, fluxos, protótipos e sistemas de design, sem deixar de lado o design e a programação de jogos.</p>
+    <p>Como já programei o que desenho, converso bem com desenvolvimento e entrego arquivos pensados para virar produto. No trabalho remoto, conto com comunicação escrita clara, organização em Trello e Notion e autonomia para cuidar das minhas entregas. Falo inglês em nível avançado (C1).</p>
+    <ol class="tl">
+      <li><time>2025</time><div><b>Desenvolvedor front-end · Feeder Intelligence</b><span>Fev a dez · Interfaces no Figma e implementação fiel em Flutter, mobile e desktop</span></div></li>
+      <li><time>2023–2024</time><div><b>Desenvolvedor front-end · Mobiis</b><span>Set 2023 a abr 2024 · Prototipação no Figma e desenvolvimento em Flutter com foco em usabilidade</span></div></li>
+      <li><time>2024–2028</time><div><b>Bacharelado em Design · CESAR School</b><span>Em andamento · Recife</span></div></li>
+      <li><time>2020–2023</time><div><b>Bacharelado em Jogos Digitais · Unicap</b><span>Concluído · Recife</span></div></li>
+    </ol>
+  </div>
+  <div class="sk rv" id="skills"></div>
+</div></section>
+
+<style>
+.contact{position:relative;background:var(--brand);overflow:hidden;isolation:isolate}
+.r3{width:min(50vw,560px);aspect-ratio:1;right:-14vw;bottom:-20vw;animation:pulse 12s ease-in-out infinite}
+.contact h2{font-size:clamp(36px,5.4vw,68px);letter-spacing:-.02em;max-width:14em}
+.contact p{color:#efecfb;max-width:36em;margin:16px 0 28px}
+.cl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px}
+.cl a,.cl div{display:block;background:#191828;border-radius:14px;padding:18px 20px;text-decoration:none;color:var(--ink);transition:transform .3s var(--ease),box-shadow .3s}
+.cl a:hover{transform:translateY(-4px);box-shadow:0 0 0 1.5px #cfc8f5}
+.cl small{display:block;color:var(--mute);font-size:13.5px;margin-bottom:2px}
+.cl b{font-weight:600;overflow-wrap:anywhere}
+.cl button{margin-top:10px;background:var(--sf2);color:var(--ink);border:0;border-radius:8px;padding:0 14px;min-height:40px;font:inherit;font-size:14px;cursor:pointer}
+.cl button:hover{background:var(--line)}
+footer{padding:24px 0;color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
+</style>
+<section class="band contact" id="contato">
+  <div class="rings r3" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="w rv">
+    <h2>Vamos conversar sobre a sua vaga?</h2>
+    <p>Estou procurando oportunidades remotas em UX/UI e em jogos. Me escreva por e-mail ou pelo LinkedIn.</p>
+    <div class="cl">
+      <div><small>E-mail</small><b>arturmiranda78@gmail.com</b><br><button type="button" id="copy">Copiar e-mail</button></div>
+      <a href="https://www.linkedin.com/in/arturmirandaqueiroz/"><small>LinkedIn</small><b>in/arturmirandaqueiroz</b></a>
+      <a href="https://www.behance.net/arturqueiroz25"><small>Behance</small><b>behance.net/arturqueiroz25</b></a>
+      <a href="https://athix.itch.io/"><small>Jogos</small><b>athix.itch.io</b></a>
+    </div>
+  </div>
+</section>
+<footer><div class="w">Artur Miranda Queiroz · Designer de UX/UI · Recife, PE</div></footer>
+
+<style>
+dialog{border:0;padding:0;background:transparent;max-width:min(96vw,1600px);max-height:94vh}
+dialog[open]{animation:up .35s var(--ease)}
+dialog::backdrop{background:rgb(10 9 20/.9)}
+dialog img{max-height:84vh;width:auto;max-width:100%;border-radius:10px;margin:auto}
+dialog .bar{display:flex;justify-content:space-between;align-items:center;gap:12px;color:var(--ink);padding:0 0 10px}
+dialog button{background:var(--sf2);color:var(--ink);border:0;border-radius:10px;min-height:44px;padding:0 16px;font:inherit;cursor:pointer}
+</style>
+<dialog id="zoom"><div class="bar"><span id="zcap"></span><button type="button" id="zclose">Fechar</button></div><img id="zimg" alt=""></dialog>
+
+<script>
+{
+const P='Prototipei todas as telas no Figma.';
+const groups=[
+ {id:'ux',name:'UX/UI',intro:'Produtos digitais do fluxo ao detalhe de componente, para mobile e web.',cases:[
+  {id:'socia',fig:'https://www.figma.com/design/uUIROfxI7sso2kMgxGLSKV/Figma-SocIA?t=cfN4CJKw8sDXAw7u-0',title:'SociA',sub:'Serviços da CAIXA em uma conversa',cover:'socia-hero',pos:'0 0',cat:'UX/UI · Mobile',card:'Assistente virtual para entender benefícios sem sair do chat.',
+   tags:['Estudo de design','App mobile','Design conversacional','Superapp CAIXA'],me:P,
+   dl:[['O desafio','Quem recebe um benefício social e vê o valor mudar precisa entender o motivo e saber se deve fazer alguma coisa. Essa resposta costuma estar espalhada em vários menus.'],
+       ['A proposta','Uma assistente virtual dentro do superapp da Caixa Econômica Federal. No exemplo do protótipo, Camila pergunta por que o Bolsa Família veio menor; a SociA explica que o adicional foi recalculado, confirma que o cadastro está regular e diz que não é preciso fazer nada.'],
+       ['Decisões de design','A navegação por atalhos do app original foi mantida e ganhou uma entrada para a SociA na barra inferior. A conversa segue três passos: perguntar, entender e saber o que fazer. Cada resposta tem um botão de áudio.']],
+   note:'Protótipo conceitual baseado no superapp da Caixa Econômica Federal.',
+   shots:[['socia-hero','SociA: serviços da CAIXA em uma conversa.','full'],['socia-fluxo','Do benefício menor à dúvida resolvida: perguntar, entender e saber o que fazer.','full'],['socia-ref','O que veio do superapp da CAIXA e o que a SociA acrescenta.','full']]},
+  {id:'klep',fig:'https://www.figma.com/design/msf5kKBT8DAYsKwtLuUJ7G/AV1---Style-Guide-KLEP?node-id=38-2&p=f&t=rEh0Rw2WHk9aWg1q-0',title:'Klep',sub:'Sua agenda de saúde em um só lugar',cover:'klep-hero',cat:'UX/UI · Mobile',card:'App para marcar e acompanhar consultas e exames, com 22 telas e style guide.',
+   tags:['App mobile','22 telas e estados','Style guide','Acessibilidade'],me:'Projeto em equipe com Caio Leão, Gabriela Sampaio e Maria Cordeiro. '+P,
+   dl:[['O produto','O Klep reúne agendamento e acompanhamento de consultas e exames, do primeiro acesso à confirmação. O protótipo em alta fidelidade tem 6 capítulos: entrada, agenda, consultas, gestão de consultas, exames e conta.'],
+       ['Os fluxos','Tutorial curto antes do login com CPF; agenda do dia com estados vazios e atalhos para marcar consulta ou exame; escolha de especialidade, profissional, modalidade presencial ou online e horário; confirmação com orientações de preparo; edição e cancelamento com diálogo de confirmação.'],
+       ['Sistema visual','Um style guide documenta marca, cores, tom de voz, tipografia, componentes, grid de 4 colunas e ícones outline. A paleta foi revisada para protanopia, deuteranopia e tritanopia, e as configurações do app têm um modo daltonismo.']],
+   shots:[['klep-hero','Klep: sua agenda de saúde em um só lugar.','full'],['klep-acesso','Entrada: abertura, tutorial em três passos e login.','full'],['klep-agenda','Agenda inicial, incluindo os estados de dia sem compromissos.','full'],['klep-agendar','Agendar consulta: profissional, modalidade, horário e confirmação.',''],['klep-gerenciar','Gerenciar consultas: editar e confirmar antes de cancelar.',''],['klep-exames','Marcar e acompanhar exames.',''],['klep-conta','Perfil e configurações, com modo daltonismo.',''],['klep-marca','Style guide: a cruz arredondada representa a assistência médica.',''],['klep-icones','Style guide: ícones outline de 24 px em área de 28 px.','']]},
+  {id:'chiron',fig:'https://www.figma.com/design/d0N7bvgB339HCzjoFHLrlX/CHIRON---G7?node-id=0-1&p=f&t=B3A7HXq6YRfJEYv9-0',title:'Chiron',sub:'Proteção digital para famílias',cover:'chiron-hero',cat:'UX/UI · Mobile',card:'App para responsáveis definirem regras, acompanharem e explicarem bloqueios.',
+   tags:['App mobile','Alta fidelidade','IA','Segurança digital'],me:P,
+   dl:[['A proposta','Um aplicativo que ajuda responsáveis a definir regras de proteção, acompanhar a atividade de crianças e adolescentes e intervir quando um conteúdo é bloqueado.'],
+       ['Definir a proteção','A configuração separa o perfil do filho (nome, faixa etária e, opcionalmente, neurodivergências) das regras de bloqueio. O responsável descreve em linguagem natural o que deve ser bloqueado, escolhe plataformas e ajusta a sensibilidade da IA.'],
+       ['Acompanhar e explicar','O painel resume alertas, bloqueios e tempo de uso; a tela de monitoramento detalha filtros, detecções e controles, inclusive para pausar a proteção. Quando algo é bloqueado, a janela informa o motivo e oferece duas saídas: pedir permissão ao responsável ou pular o conteúdo.']],
+   shots:[['chiron-config','Definir a proteção: perfil do filho e regras de bloqueio.','full'],['chiron-acomp','Acompanhar a atividade: painel do responsável e monitoramento ativo.','full'],['chiron-bloqueio','Explicar o bloqueio: motivo e opções para a criança ou o adolescente.','full']]},
+  {id:'telly',fig:'https://www.figma.com/design/LItGGR9Gz6EyAEygG6vMDX/Design-System?node-id=2-4&p=f&t=edP7KbN1ylu2jvVr-0',title:'Telly',sub:'Descubra, avalie e organize séries',cover:'telly-home',cat:'UX/UI · Web e app',card:'Site e app de séries com um design system compartilhado.',
+   tags:['Web 1920 px','Mobile 430 px','Design system','Responsividade'],me:P,
+   dl:[['O produto','Um site e um app para descobrir o que assistir, ver avaliações da comunidade e reunir séries em listas pessoais.'],
+       ['Duas larguras, a mesma experiência','No desktop, menu superior, banner amplo e listas em três colunas para comparar. No mobile, banner compacto, fileiras horizontais, navegação na barra inferior e listas empilhadas com pôster e descrição lado a lado.'],
+       ['Design system','As duas versões usam a mesma paleta, os mesmos estilos de texto e uma biblioteca de componentes: cards responsivos, botões preenchido, contorno e sem fundo com estados de hover e foco, switches em três tamanhos e sidebar expandida ou compacta.']],
+   shots:[['telly-home','A página inicial no desktop e no mobile.','full'],['telly-listas','As mesmas listas, outra composição.','full'],['telly-ds','Recorte do design system.','full']]},
+  {id:'rascunhando',fig:'https://www.figma.com/design/9ReksTr1F9ioQS0nLxh8uD/Design-Site---App---Rascunhando?node-id=0-1&p=f&t=uOztjmJM2bOuk7Cj-0',title:'Rascunhando',sub:'Um portal, três formas de fazer parte',cover:'rasc-painel',cat:'UX/UI · Web',card:'Redesign de portal para gestores, alunos e visitantes de um projeto social.',
+   tags:['Redesign de interface','Desktop','26 telas','3 perfis'],me:P,
+   dl:[['O desafio','Aproximar a comunidade do Rascunhando, tornando a rotina mais clara e organizada para quem aprende, para quem organiza e para quem quer apoiar.'],
+       ['Um caminho para cada perfil','Entrada única em que a pessoa escolhe se é gestor, aluno ou visitante. O gestor acompanha frequência em tabelas com estados identificáveis e planeja avisos no calendário. O aluno encontra horários, turmas e novidades. O visitante conhece as histórias do projeto e os caminhos para apadrinhar.'],
+       ['Linguagem visual','Base sóbria em azul profundo, azul de ação para botões e links, amarelo suave para destaques e verde para apoio, com Inter em toda a interface.']],
+   note:'Redesign conceitual com conteúdo demonstrativo; não houve validação com usuários.',
+   shots:[['rasc-painel','Visão geral da área de gestão.','full'],['rasc-acesso','Entrada: cada perfil escolhe como quer acessar.',''],['rasc-frequencia','Gestão: frequência com faltas e horas por aluno.',''],['rasc-visitante','Visitante: histórias e formas de apoiar.',''],['rasc-visual','Paleta, tipografia e detalhes de interface.','']]},
+  {id:'care',fig:'https://www.figma.com/design/XHXZIEiSZNIbjycsdxNK60/CARE---Telas-e-Wireframe?node-id=2007-290&t=aikyCjUC7j6dDIoV-0',title:'Care',sub:'Do feedback ao resultado',cover:'care-capa',cat:'UX/UI · Web',card:'Plataforma que aproxima clientes e empresas por publicações e pesquisas.',
+   tags:['Produto web','Alta fidelidade','14 telas','5 capítulos'],me:'Projeto em equipe com designers e desenvolvedores. '+P,
+   dl:[['O produto','Uma plataforma web em que empresas publicam novidades e criam pesquisas, e clientes acompanham as empresas que seguem e respondem às pesquisas.'],
+       ['Estrutura','O protótipo cobre a página pública (início, equipe e empresas parceiras), login e cadastro com a mesma composição, a jornada do cliente (feed, minhas pesquisas, perfil), o espaço da empresa (postagens, montar pesquisa, perfil) e as configurações de tema, privacidade e ajuda.']],
+   shots:[['care-capa','Care: do feedback ao resultado.','full'],['care-1','Descoberta: o primeiro contato com o Care.',''],['care-2','Acesso: login e cadastro.',''],['care-3','A jornada do cliente.',''],['care-4','O espaço da empresa.','']]},
+  {id:'spiritual',fig:'https://www.figma.com/design/1ZvuurMc8EPtPn0n4HGfLz/AV2---AVATAR-SITE?t=iRxkrxqxh2V5G2JG-0',title:'Spiritual World',sub:'Uma jornada pelo mundo de Avatar',cover:'sw-inicio',cat:'UX/UI · Web',card:'Site de fã com mapa das nações, cursos de dobra e loja temática.',
+   tags:['Site desktop','Alta fidelidade','17 telas e estados','E-commerce'],me:'Projeto em equipe com Caio Leão, Gabi Sampaio e Maria Cordeiro.',
+   dl:[['A proposta','Um site inspirado em Avatar que reúne um mapa interativo das quatro nações, cursos de dobra elemental e uma loja temática.'],
+       ['Estrutura','As quatro páginas de nação seguem a mesma estrutura, com imagens e cores próprias de cada região. A escolha do elemento abre a página do curso, onde é possível conhecer os mestres e agendar uma aula em um calendário.'],
+       ['Da vitrine à compra','A loja cobre catálogo com filtros, detalhes do produto com itens relacionados, carrinho com confirmação e a mensagem final de compra realizada.']],
+   note:'Projeto acadêmico de fã. Personagens e imagens de Avatar pertencem aos seus detentores.',
+   shots:[['sw-inicio','Abertura: página inicial e quem somos.','full'],['sw-nacoes','As quatro nações: mapa interativo e páginas de cada região.',''],['sw-dobras','Cursos de dobra: água e terra.',''],['sw-loja','Da vitrine à compra.','full']]}
+ ]},
+ {id:'pesquisa',name:'Pesquisa e design de serviço',intro:'Entender antes de propor: personas, mapas de empatia, jornadas e critérios de decisão.',cases:[
+  {id:'filmae',title:'Filmaê',sub:'Cinema que não termina quando os créditos sobem',cover:'filmae-ref',cat:'Design de serviço',card:'Cineclube em um bar: pesquisa, síntese e planejamento da experiência.',
+   tags:['Design de serviço','Pesquisa','Personas','Jornada do usuário'],me:'Trabalho em grupo: todos participaram de todas as etapas.',
+   dl:[['O desafio','Como aproximar o público do cinema independente e transformar a exibição em uma experiência de encontro e troca?'],
+       ['Pesquisa','O grupo analisou duas experiências de referência, o Cine Olinda pela ótica do público e a mostra Afroidentidade pela ótica de quem realiza, com personas, mapas de empatia e jornadas de cada uma.'],
+       ['Da análise ao critério','Os achados viraram critérios: clareza para participar, conforto para permanecer e conexão além da sessão. A proposta final, um cineclube em ambiente de bar com conversa mediada, quiz e convivência, foi detalhada em uma jornada com ações, pensamentos, emoções, pontos de contato e bastidores.']],
+   note:'As emoções da jornada são hipóteses de projeto, não dados medidos.',
+   shots:[['filmae-ref','Referências analisadas: Cine Olinda e mostra Afroidentidade.','full'],['filmae-jornada','Jornada proposta do cineclube, da descoberta ao pagamento da conta.','full']]},
+  {id:'persona',title:'Arte, autonomia e experiência de jogo',sub:'A pesquisa de UX por trás do By Us',cover:'persona-capa',cat:'UX + Game design',card:'Proto-persona, empatia e jornada do jogador para o jogo By Us.',
+   tags:['Proto-persona','Mapa de empatia','Jornada do jogador','Matriz de priorização'],me:'Feito em conjunto com colegas da equipe do jogo.',
+   dl:[['O conceito','Um jogo sobre produzir arte por encomenda em um universo medieval, explorando a industrialização da arte e a perda de autonomia criativa. A questão de design: equilibrar diversão, compreensão das mecânicas e reflexão crítica sem deixar a mensagem direta demais.'],
+       ['Métodos','Brainstorm e moodboard para abrir possibilidades; proto-persona e mapa de empatia para tornar explícitas as suposições sobre o público; jornada do cliente e do jogador, da descoberta à fidelização; e matriz com dificuldade, viabilidade e desejabilidade para comparar ideias.'],
+       ['Da empatia ao critério','Cada dor virou um critério de experiência: aprendizado gradual com um primeiro objetivo simples, espaço para expressão, consequências legíveis e uma HUD que separa o essencial do secundário.']],
+   note:'As personas são hipóteses; o próprio case lista os testes necessários para validá-las.',
+   links:[['Ver o jogo By Us','#byus']],
+   shots:[['persona-proto','Proto-persona e a passagem da empatia aos critérios de experiência.','full'],['persona-jornada','Jornada do cliente e do jogador.','full']]}
+ ]},
+ {id:'grafico',name:'Design gráfico',intro:'Identidade, informação visual e composição.',cases:[
+  {id:'marca',title:'Identidade pessoal',sub:'Um monograma que nasceu de uma assinatura',cover:'marca-capa',cat:'Identidade visual',card:'Minha própria marca: monograma AQ, cores, tipografia e aplicações.',
+   tags:['Identidade visual','Guia de marca','Tipografia','Mockups'],me:'Projeto individual.',
+   dl:[['O conceito','A ideia surgiu ao ver meu pai assinar um documento pela primeira vez. Depois de muitas folhas rabiscando a minha própria assinatura, cheguei a um monograma que une o A e o Q das minhas iniciais.'],
+       ['O guia','O guia define versões colorida, positiva e negativa, assinaturas com nome e com "Design", redução máxima, zona de exclusão baseada na largura do círculo e usos indevidos. A tipografia principal é a família Kapital, com Helvetica de apoio.'],
+       ['Cores','Roxos e um azul quase preto (#5f5598, #6b5ca1 e #191828), escolhidos por motivos pessoais. São as mesmas cores deste site.']],
+   shots:[['marca-assinaturas','Assinaturas da marca.',''],['marca-cartoes','Aplicação em cartões de visita.',''],['marca-papelaria','Papelaria.',''],['marca-relevo','Monograma em relevo.','']]},
+  {id:'infografico',title:'Incidentes com tubarões',sub:'Infográfico sobre ataques em Recife e região',cover:'info-capa',cat:'Design gráfico',card:'Dados sobre ataques de tubarão transformados em uma peça ilustrada.',
+   tags:['Infografia','Visualização de dados','Ilustração'],me:'Design colaborativo com colegas.',
+   dl:[['A peça','Um infográfico vertical que organiza os incidentes com tubarões em Pernambuco: mapa por município, perfil das vítimas e atividade, estado dos casos, distribuição por mês e por fase da lua.'],
+       ['Decisões','A paleta escurece do céu ao fundo do mar conforme a leitura avança. Gráficos de rosca, barras e linha se alternam de acordo com o tipo de dado, e a peça termina com pictogramas de quando evitar o banho de mar.']],
+   shots:[['info-full','Infográfico completo (role dentro do quadro).','full tall']]}
+ ]},
+ {id:'jogos',name:'Jogos',intro:'Formado em Jogos Digitais, trabalho com game design e programação.',cases:[
+  {id:'byus',title:'By Us',sub:'Um puzzle narrativo sobre arte e obediência',cover:'byus-castelo',cat:'Jogos · Programação e game design',card:'Você é um pintor numa linha de produção artística de um reino.',
+   tags:['Puzzle narrativo','Game design','Programação','Estúdio Redress'],me:'Fiz a programação e o game design junto com colegas.',
+   dl:[['O jogo','O jogador é um dos pintores de uma linha de produção artística. Cada encomenda chega com uma descrição, um esboço e as cores permitidas; o jogador faz o decalque, aplica as cores e as inscrições. No fim do expediente, as obras são inspecionadas e o salário vem em função da quantidade e da precisão.'],
+       ['A mecânica conta a história','O salário precisa cobrir as necessidades do personagem e a compra de ferramentas, como carimbos e máscaras de ferro. Cada ferramenta acelera a produção e deixa a pintura mais mecânica, para que o jogador sinta a perda gradual da expressão artística.'],
+       ['Processo','Pesquisa de viabilidade e de desejabilidade do público, ideação, paper prototyping, fluxogramas, wireframes, concepts e storyboards, com o loop de gameplay em testes e iteração constantes.']],
+   links:[['Jogar a alpha no itch.io ↗','https://redress-studio.itch.io/by-us'],['Ver a pesquisa de UX do jogo','#persona']],
+   shots:[['VIDEO:byus-trailer:byus-titulo','Trailer de status report com storyboards e gameplay.','full'],['byus-castelo','Encomenda: o grandioso castelo real, com as cores indicadas.',''],['byus-decalque','Decalque com carvão e paleta de cores.',''],['byus-referencias','Livro de referências com as figuras do reino.',''],['byus-coelho','Teste de pintura de uma figura sobre o decalque.','']]},
+  {id:'immured',title:'The Immured Woman',sub:'Jogo de atmosfera sombria',cover:'im-menu',cat:'Jogos · Programação',card:'Programação de um jogo com estética de gravação e papel envelhecido.',
+   tags:['Programação','Unity','Trabalho em equipe'],me:'Fiquei responsável pela programação. A arte e a interface mostradas aqui foram feitas por colegas da equipe.',
+   dl:[['O projeto','Um jogo de clima sombrio cuja interface imita o visor de uma câmera gravando. As telas de configurações e créditos usam papel envelhecido em moldura ornamentada.']],
+   links:[['Perfil no itch.io','https://athix.itch.io/']],
+   shots:[['im-menu','Menu principal.','full'],['im-settings','Tela de configurações.',''],['im-credits','Tela de créditos.','']]}
+ ]}
+];
+const extra=[['Site Oracle','https://www.figma.com/proto/WiYmiCdwvVNd3Pq0HD28yM/Oracle?node-id=1-169'],['Revista','https://www.figma.com/proto/yJRAUJrKdR8zbPdLkfnJ7W/Revista?node-id=60-1013&starting-point-node-id=60%3A1013']];
+const skills=[
+ ['Pesquisa e estratégia',['Proto-personas','Mapas de empatia','Jornada do usuário','Design de serviço','Matriz de priorização','Síntese de pesquisa']],
+ ['Interface',['Figma','Protótipos de alta fidelidade','Design systems','Componentes e variantes','Web e mobile responsivos','Acessibilidade de cor']],
+ ['Visual',['Identidade visual','Style guides','Tipografia','Infografia','Photoshop','Illustrator']],
+ ['Código e jogos',['Flutter','Handoff para desenvolvimento','Unity','Game design','Programação de jogos']],
+ ['Forma de trabalhar',['Trabalho remoto','Trello','Notion','Inglês C1','Trabalho em equipe']]
+];
+const stripItems=['Figma','Pesquisa com usuários','Design systems','Protótipos de alta fidelidade','Jornadas','Flutter','Game design','Identidade visual','Acessibilidade','Unity'];
+const e=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+$('strip').innerHTML=[...stripItems,...stripItems].map((s,i)=>`<li${i>=stripItems.length?' aria-hidden="true"':''}>${e(s)}</li>`).join('');
+const all=groups.flatMap(g=>g.cases.map(c=>({...c,g:g.id})));
+$('cards').innerHTML=all.map(c=>`<a class="card rv" data-g="${c.g}" href="#${c.id}"><div class="im"><img src="img/${c.cover}.webp" alt="" loading="lazy"${c.pos?` style="object-position:${c.pos}"`:''}></div><div class="t"><span class="cat">${e(c.cat)}</span><h3>${e(c.title)}</h3><p>${e(c.card)}</p></div></a>`).join('');
+$('filters').innerHTML=[['todos','Todos',all.length],...groups.map(g=>[g.id,g.name,g.cases.length])].map(([id,n,k],i)=>`<button type="button" data-f="${id}" aria-pressed="${i===0}">${e(n)}<span>${k}</span></button>`).join('');
+$('filters').addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b)return;const f=b.dataset.f;
+  $('filters').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+  document.querySelectorAll('#cards .card').forEach((c,i)=>{const show=f==='todos'||c.dataset.g===f;c.classList.toggle('out',!show);c.classList.remove('pop');if(show){void c.offsetWidth;c.style.animationDelay=(i%6)*40+'ms';c.classList.add('pop','in')}})});
+const shot=([f,cap,cls])=>{
+  if(f.startsWith('VIDEO:')){const[,v,poster]=f.split(':');return `<figure class="${cls}"><video src="img/${v}.mp4" poster="img/${poster}.webp" controls muted playsinline loop preload="metadata" data-auto></video><figcaption>${e(cap)}</figcaption></figure>`}
+  return `<figure class="${cls}"><button type="button" data-z aria-label="Ampliar: ${e(cap)}"><div class="${cls.includes('tall')?'tall':''}"><img src="img/${f}.webp" alt="${e(cap)}" loading="lazy"></div></button><figcaption>${e(cap)}</figcaption></figure>`};
+const kase=c=>`<article class="case" id="${c.id}"><div class="ch rv"><div><h3>${e(c.title)}</h3><p class="sub">${e(c.sub)}</p><ul class="tags">${c.tags.map(t=>`<li>${e(t)}</li>`).join('')}</ul>${c.note?`<p class="note">${e(c.note)}</p>`:''}${(c.fig||c.links)?`<div class="links">${c.fig?`<a class="fig" href="${e(c.fig)}">Abrir no Figma ↗</a>`:''}${(c.links||[]).map(([t,u])=>`<a href="${e(u)}">${e(t)}</a>`).join('')}</div>`:''}</div><dl>${c.dl.map(([t,d])=>`<div><dt>${e(t)}</dt><dd>${e(d)}</dd></div>`).join('')}</dl></div><div class="shots">${c.shots.map(s=>shot(s).replace('<figure ','<figure data-rv ')).join('')}</div></article>`;
+const more=`<article class="case"><div class="ch rv"><div><h3>Mais protótipos no Figma</h3><p class="sub">Protótipos navegáveis abertos no Figma</p></div><div class="links">${extra.map(([t,u])=>`<a href="${e(u)}">${e(t)} ↗</a>`).join('')}</div></div></article>`;
+$('groups').innerHTML=groups.map(g=>`<div class="group" id="${g.id}"><h2 class="rv">${e(g.name)}</h2><p class="rv">${e(g.intro)}</p>${g.cases.map(kase).join('')}${g.id==='ux'?more:''}</div>`).join('');
+document.querySelectorAll('[data-rv]').forEach(f=>f.classList.add('rv'));
+$('skills').innerHTML=skills.map(([h,l])=>`<div><h3>${e(h)}</h3><ul>${l.map(x=>`<li>${e(x)}</li>`).join('')}</ul></div>`).join('');
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const rvs=document.querySelectorAll('.rv');
+if('IntersectionObserver' in window&&!reduce){
+  const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}}),{rootMargin:'0px 0px -8% 0px'});
+  rvs.forEach(r=>io.observe(r));
+}else rvs.forEach(r=>r.classList.add('in'));
+const vio=new IntersectionObserver(es=>es.forEach(en=>{const v=en.target;if(reduce)return;if(en.isIntersecting)v.play().catch(()=>{});else v.pause()}),{threshold:.4});
+document.querySelectorAll('video[data-auto]').forEach(v=>vio.observe(v));
+const top=$('top');const navs=[...document.querySelectorAll('.top nav a')];
+const onScroll=()=>top.classList.toggle('sc',scrollY>10);addEventListener('scroll',onScroll,{passive:true});onScroll();
+const sio=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){const id=en.target.id==='cases'?'trabalhos':en.target.id;navs.forEach(a=>a.classList.toggle('on',a.dataset.s===id))}}),{rootMargin:'-45% 0px -50% 0px'});
+['trabalhos','cases','sobre','contato'].forEach(id=>sio.observe($(id)));
+const dz=$('zoom'),zi=$('zimg'),zc=$('zcap');
+document.addEventListener('click',ev=>{const b=ev.target.closest('[data-z]');if(!b)return;const im=b.querySelector('img');zi.src=im.src;zi.alt=im.alt;zc.textContent=im.alt;try{dz.showModal()}catch(_){}});
+$('zclose').addEventListener('click',()=>dz.close());
+dz.addEventListener('click',ev=>{if(ev.target===dz)dz.close()});
+$('copy').addEventListener('click',async ev=>{try{await navigator.clipboard.writeText('arturmiranda78@gmail.com');ev.target.textContent='E-mail copiado'}catch(_){ev.target.textContent='Selecione e copie o e-mail acima'}});
+}
+</script>
+</body>
+</html>
